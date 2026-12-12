@@ -6,11 +6,11 @@ DO THIS:
 
 Download release from: https://github.com/supertuxkart/stk-assets-mobile
 
-Run generate_assets script in /home/jonas/Code2/C++/stk-code/android
+Run generate_assets script in /home/jonas/dev/cpp/stk-code/android
 
 Seems like shaderc was missing from android-deps...
 
-In /home/jonas/Code2/C++/stk-code/lib/
+In /home/jonas/dev/cpp/stk-code/lib/
 
 Do:
 
@@ -20,11 +20,11 @@ git checkout e3846cda59a85acb0c47a6cb9e6b4adbb111e54b
 
 git reset --hard
 
-In /home/jonas/Code2/C++/stk-code/lib/shaderc/utils:
+In /home/jonas/dev/cpp/stk-code/lib/shaderc/utils:
 
 ./git-sync-deps
 
-Then, in /home/jonas/Code2/C++/stk-code/android:
+Then, in /home/jonas/dev/cpp/stk-code/android:
 
 # export ANDROID_HOME=/home/jonas/Android/Sdk
 
@@ -50,7 +50,7 @@ or: export BUILD_TYPE=release (see readme in android dir for more release info)
 
 See more info in https://github.com/supertuxkart/stk-code/android
 
-/home/jonas/Code2/C++/stk-code/android/README.ANDROID
+/home/jonas/dev/cpp/stk-code/android/README.ANDROID
 
 Then: ./make.sh -j4
 

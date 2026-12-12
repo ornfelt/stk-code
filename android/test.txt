@@ -1,5 +1,5 @@
 Building APK
-cp: cannot stat '/home/jonas/Code2/C++/stk-code/android/../lib/sdl2/android-project/app/src/main/java/org/libsdl/app/SDLSurface.java': No such file or directory
+cp: cannot stat '/home/jonas/dev/cpp/stk-code/android/../lib/sdl2/android-project/app/src/main/java/org/libsdl/app/SDLSurface.java': No such file or directory
 COMPILE_SDK_VERSION=30
 STK_MIN_ANDROID_SDK=16
 STK_TARGET_ANDROID_SDK=30

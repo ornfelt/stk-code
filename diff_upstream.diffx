@@ -117,11 +117,11 @@ index 000000000..5054d32e4
 +
 +Download release from: https://github.com/supertuxkart/stk-assets-mobile
 +
-+Run generate_assets script in /home/jonas/Code2/C++/stk-code/android
++Run generate_assets script in /home/jonas/dev/cpp/stk-code/android
 +
 +Seems like shaderc was missing from android-deps...
 +
-+In /home/jonas/Code2/C++/stk-code/lib/
++In /home/jonas/dev/cpp/stk-code/lib/
 +
 +Do:
 +
@@ -131,11 +131,11 @@ index 000000000..5054d32e4
 +
 +git reset --hard
 +
-+In /home/jonas/Code2/C++/stk-code/lib/shaderc/utils:
++In /home/jonas/dev/cpp/stk-code/lib/shaderc/utils:
 +
 +./git-sync-deps
 +
-+Then, in /home/jonas/Code2/C++/stk-code/android:
++Then, in /home/jonas/dev/cpp/stk-code/android:
 +
 +# export ANDROID_HOME=/home/jonas/Android/Sdk
 +
@@ -161,7 +161,7 @@ index 000000000..5054d32e4
 +
 +See more info in https://github.com/supertuxkart/stk-code/android
 +
-+/home/jonas/Code2/C++/stk-code/android/README.ANDROID
++/home/jonas/dev/cpp/stk-code/android/README.ANDROID
 +
 +Then: ./make.sh -j4
 +
@@ -813,7 +813,7 @@ index 000000000..bddd51d0c
 +++ b/android/test.txt
 @@ -0,0 +1,101 @@
 +Building APK
-+cp: cannot stat '/home/jonas/Code2/C++/stk-code/android/../lib/sdl2/android-project/app/src/main/java/org/libsdl/app/SDLSurface.java': No such file or directory
++cp: cannot stat '/home/jonas/dev/cpp/stk-code/android/../lib/sdl2/android-project/app/src/main/java/org/libsdl/app/SDLSurface.java': No such file or directory
 +COMPILE_SDK_VERSION=30
 +STK_MIN_ANDROID_SDK=16
 +STK_TARGET_ANDROID_SDK=30
